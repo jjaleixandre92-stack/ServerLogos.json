@@ -1,0 +1,10 @@
+{
+  "Images": [
+    {
+      "URL": "https://i.imgur.com/9IsT7Cx.png",
+      "Pos": "BottomLeft",
+      "Persist": true,
+      "FadeTime": 5
+    }
+  ]
+}
